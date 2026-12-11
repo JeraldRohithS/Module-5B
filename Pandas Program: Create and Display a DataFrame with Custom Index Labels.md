@@ -37,7 +37,7 @@ print(df)
 ```
 
 ## Output
-
+`
         name  score  attempts qualify
 a  Anastasia   12.5         1     yes
 b       Dima    9.0         3      no
